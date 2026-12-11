@@ -302,13 +302,13 @@ var FOODS = [
  {n:'金针菇',a:'金菇',c:'菌菇',e:'🍄',k:32,p:2.4,cb:6.0,f:0.4,fb:2.7,lv:[3,3,3,3],t:'纤维多，涮煮要熟透'},
  {n:'木耳',a:'黑木耳',c:'菌菇',e:'🍄',k:27,p:1.5,cb:6.0,f:0.2,fb:2.6,lv:[3,3,3,3],t:'泡发别超 4 小时，久泡易滋生细菌'},
  {n:'平菇',a:'侧耳',c:'菌菇',e:'🍄',k:24,p:1.9,cb:4.6,f:0.3,fb:2.3,lv:[3,3,3,3],t:'高蛋白低脂，涮火锅也好'},
- {n:'黄豆',a:'大豆',c:'豆类',e:'🫘',k:390,p:35,cb:34,f:16,fb:15.5,lv:[3,3,2,3],t:'干货热量高，按 25 g 干豆折算一份'},
+ {n:'黄豆',a:'大豆',c:'豆类',e:'🌱',k:390,p:35,cb:34,f:16,fb:15.5,lv:[3,3,2,3],t:'干货热量高，按 25 g 干豆折算一份'},
  {n:'北豆腐',a:'老豆腐',c:'豆制品',e:'🧊',k:98,p:12.2,cb:1.5,f:4.8,fb:0.5,lv:[3,3,3,3],t:'钙含量高，痛风缓解期可适量'},
  {n:'豆浆',a:'豆奶',c:'豆制品',e:'🥛',k:31,p:3.0,cb:1.2,f:1.6,fb:1.1,lv:[3,3,3,3],t:'必须彻底煮沸，生豆浆含胰蛋白酶抑制剂'},
- {n:'腐竹',a:'豆筋',c:'豆制品',e:'🫘',k:461,p:44.6,cb:22.3,f:21.7,fb:1.0,lv:[2,3,2,2],t:'干货热量高，一小把就够一份蛋白'},
- {n:'绿豆',a:'青小豆',c:'豆类',e:'🫘',k:329,p:21.6,cb:62,f:0.8,fb:6.4,lv:[3,3,3,2],t:'煮汤别加太多糖'},
- {n:'红豆',a:'赤小豆',c:'豆类',e:'🫘',k:324,p:20.2,cb:63.4,f:0.6,fb:7.7,lv:[3,3,3,2],t:'钾和纤维都高，当主食的一部分'},
- {n:'毛豆',a:'枝豆',c:'豆类',e:'🫘',k:131,p:13.1,cb:10.5,f:5.0,fb:4.0,lv:[3,3,3,3],t:'高蛋白零食，盐水煮最省事'},
+ {n:'腐竹',a:'豆筋',c:'豆制品',e:'🌱',k:461,p:44.6,cb:22.3,f:21.7,fb:1.0,lv:[2,3,2,2],t:'干货热量高，一小把就够一份蛋白'},
+ {n:'绿豆',a:'青小豆',c:'豆类',e:'🌱',k:329,p:21.6,cb:62,f:0.8,fb:6.4,lv:[3,3,3,2],t:'煮汤别加太多糖'},
+ {n:'红豆',a:'赤小豆',c:'豆类',e:'🌱',k:324,p:20.2,cb:63.4,f:0.6,fb:7.7,lv:[3,3,3,2],t:'钾和纤维都高，当主食的一部分'},
+ {n:'毛豆',a:'枝豆',c:'豆类',e:'🌱',k:131,p:13.1,cb:10.5,f:5.0,fb:4.0,lv:[3,3,3,3],t:'高蛋白零食，盐水煮最省事'},
  {n:'鸡胸肉',a:'鸡脯肉',c:'禽肉',e:'🍗',k:133,p:19.4,cb:2.5,f:5.0,fb:0,lv:[3,3,3,3],t:'蛋白质密度最高的一块肉，别煎老'},
  {n:'鸡腿肉',a:'琵琶腿',c:'禽肉',e:'🍗',k:181,p:16.0,cb:0,f:13.0,fb:0,lv:[2,3,2,3],t:'去皮后脂肪降一半'},
  {n:'猪里脊',a:'瘦肉',c:'畜肉',e:'🥩',k:155,p:20.2,cb:0.7,f:7.9,fb:0,lv:[3,3,2,3],t:'炒前上浆少油，口感嫩不柴'},
@@ -344,7 +344,72 @@ var FOODS = [
  {n:'葵花子',a:'瓜子',c:'坚果',e:'🌻',k:606,p:19.1,cb:16,f:53.4,fb:8.6,lv:[2,3,2,3],t:'一把 20 g 就 120 kcal，聊天易超'},
  {n:'海带',a:'昆布',c:'藻类',e:'🌿',k:14,p:1.2,cb:2.1,f:0.1,fb:0.9,lv:[3,3,2,3],t:'碘高，甲状腺疾病按医嘱'},
  {n:'紫菜',a:'索菜',c:'藻类',e:'🌿',k:250,p:26.7,cb:44.1,f:1.1,fb:21.6,lv:[3,3,3,3],t:'干紫菜薄薄一张≈2 g，煮汤最方便'},
- {n:'蜂蜜',a:'蜜糖',c:'调味',e:'🍯',k:321,p:0.4,cb:80,f:0,fB:0,fb:0,lv:[1,2,1,1],t:'本质是糖，一岁内婴儿禁食'}
+ {n:'蜂蜜',a:'蜜糖',c:'调味',e:'🍯',k:321,p:0.4,cb:80,f:0,fB:0,fb:0,lv:[1,2,1,1],t:'本质是糖，一岁内婴儿禁食'},
+ {n:'芥蓝',a:'甘蓝菜',c:'叶菜',e:'🥬',k:24,p:2.1,cb:4.1,f:0.5,fb:1.6,lv:[3,3,3,3],t:'钙与维C都高，焯水后清炒'},
+ {n:'苋菜',a:'青香苋',c:'叶菜',e:'🥬',k:25,p:2.8,cb:3.6,f:0.4,fb:2.2,lv:[3,3,3,3],t:'铁和钙在叶菜里偏高，汤变红是正常'},
+ {n:'茼蒿',a:'蓬蒿',c:'叶菜',e:'🥬',k:24,p:1.9,cb:3.9,f:0.3,fb:1.2,lv:[3,3,3,3],t:'钾偏高，涮锅别久煮'},
+ {n:'油麦菜',a:'莜麦菜',c:'叶菜',e:'🥬',k:15,p:1.4,cb:2.1,f:0.4,fb:1.0,lv:[3,3,3,3],t:'热量很低，蒜蓉清炒最省油'},
+ {n:'荠菜',a:'护生草',c:'叶菜',e:'🥬',k:27,p:2.9,cb:4.7,f:0.4,fb:1.7,lv:[3,3,3,3],t:'野菜里蛋白较高，包馄饨很合适'},
+ {n:'西葫芦',a:'角瓜',c:'瓜类',e:'🥒',k:19,p:0.8,cb:3.8,f:0.2,fb:0.6,lv:[3,3,3,3],t:'水分高、吸油少，适合控热量'},
+ {n:'秋葵',a:'羊角豆',c:'果菜',e:'🥒',k:37,p:1.9,cb:7.5,f:0.2,fb:3.9,lv:[3,3,3,3],t:'黏液是可溶性纤维，整根焯水'},
+ {n:'芦笋',a:'石刁柏',c:'茎菜',e:'🌾',k:22,p:2.6,cb:4.1,f:0.2,fb:1.9,lv:[3,3,3,3],t:'叶酸丰富，焯一分钟即可'},
+ {n:'豆角',a:'四季豆',c:'豆荚',e:'🌱',k:34,p:2.5,cb:6.7,f:0.2,fb:2.7,lv:[3,3,3,3],t:'必须彻底熟透，半生含皂苷易致呕吐'},
+ {n:'荷兰豆',a:'甜豆',c:'豆荚',e:'🌱',k:42,p:2.8,cb:7.6,f:0.2,fb:2.6,lv:[3,3,3,3],t:'快炒保脆，同样要炒透'},
+ {n:'洋葱',a:'圆葱',c:'葱蒜类',e:'🧅',k:40,p:1.1,cb:9.0,f:0.2,fb:1.7,lv:[3,3,3,3],t:'含硫化物，切前冷藏能少流泪'},
+ {n:'大蒜',a:'蒜头',c:'葱蒜类',e:'🧄',k:128,p:6.2,cb:28.6,f:0.3,fb:1.0,lv:[3,3,3,2],t:'拍碎放十分钟再下锅，蒜素更充分'},
+ {n:'生姜',a:'姜',c:'葱蒜类',e:'🌿',k:43,p:1.3,cb:10.3,f:0.6,fb:2.7,lv:[3,3,3,3],t:'去腥提味，用量不计热量'},
+ {n:'辣椒',a:'尖椒',c:'果菜',e:'🌶',k:32,p:1.3,cb:5.7,f:0.4,fb:2.1,lv:[3,3,2,2],t:'维C很高，胃病人群控制量'},
+ {n:'黄豆芽',a:'豆芽',c:'豆制品',e:'🌱',k:44,p:4.5,cb:4.5,f:1.6,fb:1.5,lv:[3,3,3,3],t:'发芽后维C增加，炒前焯水去豆腥'},
+ {n:'竹笋',a:'笋',c:'茎菜',e:'🎋',k:23,p:2.6,cb:3.6,f:0.2,fb:1.8,lv:[3,3,3,3],t:'草酸偏高，焯水后再烧'},
+ {n:'芋头',a:'芋艿',c:'根茎',e:'🥔',k:79,p:2.2,cb:18.1,f:0.2,fb:1.0,lv:[2,3,2,2],t:'当主食算，蒸比炸好'},
+ {n:'紫薯',a:'紫心甘薯',c:'根茎',e:'🍠',k:82,p:1.1,cb:19.0,f:0.2,fb:1.6,lv:[3,3,2,2],t:'花青素多，同样算主食'},
+ {n:'糙米',a:'全米',c:'主食',e:'🌾',k:348,p:7.7,cb:77.9,f:2.7,fb:3.4,lv:[3,3,3,3],t:'纤维高于白米，提前泡两小时更好煮'},
+ {n:'黑米',a:'紫米',c:'主食',e:'🌾',k:341,p:9.4,cb:72.2,f:2.5,fb:3.9,lv:[3,3,3,3],t:'花青素多，和白米掺着煮'},
+ {n:'糯米',a:'江米',c:'主食',e:'🍚',k:350,p:7.3,cb:78.3,f:1.0,fb:0.8,lv:[2,3,1,2],t:'升糖快、不易消化，血糖异常者少食'},
+ {n:'荞麦面',a:'荞面',c:'主食',e:'🍜',k:280,p:11.3,cb:57.0,f:1.7,fb:5.1,lv:[3,3,3,3],t:'蛋白与纤维都高于普通面条'},
+ {n:'全麦面包',a:'全麦吐司',c:'主食',e:'🍞',k:246,p:9.0,cb:45.0,f:3.5,fb:6.0,lv:[3,3,3,3],t:'看配料表第一位是不是全麦粉'},
+ {n:'粉丝',a:'粉条',c:'主食',e:'🍜',k:338,p:0.8,cb:83.7,f:0.2,fb:1.1,lv:[2,3,2,2],t:'纯淀粉，饱腹感差，要配蛋白与蔬菜'},
+ {n:'南豆腐',a:'嫩豆腐',c:'豆制品',e:'🧊',k:57,p:6.2,cb:2.4,f:2.5,fb:0.4,lv:[3,3,3,3],t:'口感嫩适合做汤，钙低于北豆腐'},
+ {n:'豆腐干',a:'香干',c:'豆制品',e:'🧊',k:140,p:16.2,cb:1.7,f:7.2,fb:0.8,lv:[3,3,3,3],t:'蛋白密度高，注意钠含量'},
+ {n:'千张',a:'豆腐皮',c:'豆制品',e:'🧊',k:260,p:24.5,cb:5.5,f:16.0,fb:0.5,lv:[2,3,2,3],t:'蛋白高脂肪也高，一次一小把'},
+ {n:'鹰嘴豆',a:'桃尔豆',c:'豆类',e:'🌱',k:335,p:20.9,cb:60.7,f:6.0,fb:11.6,lv:[3,3,3,3],t:'纤维很高，做沙拉或打成泥'},
+ {n:'黑豆',a:'乌豆',c:'豆类',e:'🌱',k:401,p:36.0,cb:33.6,f:15.9,fb:10.2,lv:[3,3,2,3],t:'蛋白最高的豆类之一，痛风缓解期适量'},
+ {n:'猪蹄',a:'猪脚',c:'畜肉',e:'🥩',k:260,p:22.6,cb:0,f:18.8,fb:0,lv:[2,2,1,2],t:'吃胶原不等于补胶原，脂肪不少'},
+ {n:'排骨',a:'猪肋排',c:'畜肉',e:'🥩',k:278,p:18.3,cb:1.7,f:20.4,fb:0,lv:[2,3,1,2],t:'炖前焯水去血沫，糖醋做法热量翻倍'},
+ {n:'猪肝',a:'肝',c:'畜肉',e:'🥩',k:129,p:19.3,cb:5.0,f:3.5,fb:0,lv:[3,2,2,2],t:'维A与铁极高，孕期每周别超一次'},
+ {n:'牛腩',a:'牛腹肉',c:'畜肉',e:'🥩',k:332,p:17.1,cb:0,f:29.3,fb:0,lv:[1,2,1,2],t:'脂肪偏高，炖煮可撇掉浮油'},
+ {n:'鸭肉',a:'鸭',c:'禽肉',e:'🦆',k:240,p:15.5,cb:0.2,f:19.7,fb:0,lv:[2,3,2,2],t:'皮下脂肪厚，去皮能减一半油'},
+ {n:'鸡翅',a:'翅中',c:'禽肉',e:'🍗',k:194,p:17.4,cb:4.6,f:11.8,fb:0,lv:[2,3,2,2],t:'烤比炸好，一只约五十克'},
+ {n:'鸡爪',a:'凤爪',c:'禽肉',e:'🍗',k:254,p:23.9,cb:2.7,f:16.4,fb:0,lv:[2,3,2,2],t:'看着清淡其实油多，卤味盐高'},
+ {n:'培根',a:'烟肉',c:'加工肉',e:'🥓',k:541,p:22.3,cb:2.6,f:49.0,fb:0,lv:[1,2,1,1],t:'高盐高脂加工肉，偶尔尝味'},
+ {n:'火腿肠',a:'香肠',c:'加工肉',e:'🌭',k:212,p:14.0,cb:4.9,f:10.4,fb:0,lv:[1,2,1,1],t:'钠很高，一根约四百毫克钠'},
+ {n:'鳕鱼',a:'明太鱼',c:'水产',e:'🐟',k:88,p:20.4,cb:0.5,f:0.5,fb:0,lv:[3,3,3,3],t:'低脂高蛋白，适合清蒸'},
+ {n:'黄花鱼',a:'黄鱼',c:'水产',e:'🐟',k:97,p:17.7,cb:0.8,f:2.5,fb:0,lv:[3,3,3,3],t:'刺少肉嫩，红烧少放糖'},
+ {n:'鲈鱼',a:'花鲈',c:'水产',e:'🐟',k:105,p:18.6,cb:0,f:3.4,fb:0,lv:[3,3,3,3],t:'清蒸八分钟，蒸鱼豉油少放'},
+ {n:'鱿鱼',a:'柔鱼',c:'水产',e:'🦑',k:75,p:17.0,cb:3.0,f:0.8,fb:0,lv:[3,3,2,3],t:'胆固醇偏高但饱和脂肪低，痛风者适量'},
+ {n:'扇贝',a:'带子',c:'水产',e:'🐚',k:60,p:11.1,cb:2.6,f:0.6,fb:0,lv:[3,3,2,3],t:'高蛋白低脂，蒜蓉粉丝少放油'},
+ {n:'牡蛎',a:'生蚝',c:'水产',e:'🦪',k:73,p:5.3,cb:8.2,f:1.4,fb:0,lv:[3,3,1,2],t:'锌含量极高，痛风急性期回避'},
+ {n:'小龙虾',a:'克氏原螯虾',c:'水产',e:'🦞',k:93,p:18.9,cb:0.9,f:0.7,fb:0,lv:[3,3,2,3],t:'肉本身低脂，热量全在油和汤汁里'},
+ {n:'咸鸭蛋',a:'腌鸭蛋',c:'蛋类',e:'🥚',k:190,p:12.7,cb:6.3,f:12.7,fb:0,lv:[1,2,1,1],t:'一个约三克盐，高血压人群少食'},
+ {n:'皮蛋',a:'松花蛋',c:'蛋类',e:'🥚',k:171,p:14.2,cb:4.5,f:10.7,fb:0,lv:[2,2,2,1],t:'钠偏高，配姜醋吃更合适'},
+ {n:'脱脂牛奶',a:'脱脂奶',c:'奶类',e:'🥛',k:33,p:3.4,cb:5.0,f:0.2,fb:0,lv:[3,3,3,3],t:'减脂期可选，但脂溶性维生素也少了'},
+ {n:'乳清蛋白粉',a:'蛋白粉',c:'补剂',e:'🥛',k:390,p:80.0,cb:8.0,f:4.0,fb:0,lv:[3,2,2,2],t:'一次二十五克约二十克蛋白，别替代正餐'},
+ {n:'柚子',a:'文旦',c:'水果',e:'🍊',k:42,p:0.8,cb:9.5,f:0.2,fb:0.4,lv:[3,3,3,3],t:'服他汀等药物者慎食，可能影响药物代谢'},
+ {n:'哈密瓜',a:'甜瓜',c:'水果',e:'🍈',k:34,p:0.5,cb:7.9,f:0.1,fb:0.2,lv:[3,3,2,3],t:'升糖较快，一次两百克以内'},
+ {n:'桃子',a:'毛桃',c:'水果',e:'🍑',k:42,p:0.9,cb:10.9,f:0.1,fb:1.3,lv:[3,3,3,3],t:'带皮吃纤维更多，过敏者削皮'},
+ {n:'梨',a:'雪梨',c:'水果',e:'🍐',k:50,p:0.4,cb:13.3,f:0.2,fb:3.1,lv:[3,3,3,3],t:'纤维高，煮梨更易消化'},
+ {n:'芒果',a:'檬果',c:'水果',e:'🥭',k:35,p:0.6,cb:8.3,f:0.2,fb:1.3,lv:[3,3,3,2],t:'易致口周过敏，切块吃别啃皮'},
+ {n:'荔枝',a:'离枝',c:'水果',e:'🍒',k:71,p:0.9,cb:16.6,f:0.2,fb:0.5,lv:[2,3,2,2],t:'糖高，空腹大量吃可能引起低血糖'},
+ {n:'草莓',a:'洋莓',c:'水果',e:'🍓',k:32,p:1.0,cb:7.1,f:0.2,fb:1.1,lv:[3,3,3,3],t:'维C高，冲洗后再去蒂'},
+ {n:'火龙果',a:'红龙果',c:'水果',e:'🍈',k:55,p:1.1,cb:13.3,f:0.2,fb:1.6,lv:[3,3,3,3],t:'籽是不溶性纤维，腹泻时少吃'},
+ {n:'菠萝',a:'凤梨',c:'水果',e:'🍍',k:44,p:0.5,cb:10.8,f:0.1,fb:1.3,lv:[3,3,3,2],t:'盐水泡不防过敏，蛋白酶才是原因'},
+ {n:'木瓜',a:'番木瓜',c:'水果',e:'🥭',k:29,p:0.4,cb:7.0,f:0.1,fb:0.8,lv:[3,3,3,2],t:'孕期可吃，别信丰胸说法'},
+ {n:'腰果',a:'鸡腰果',c:'坚果',e:'🌰',k:559,p:17.3,cb:41.6,f:36.7,fb:3.6,lv:[2,3,2,3],t:'一把二十克就一百多千卡，别边聊边吃'},
+ {n:'开心果',a:'阿月浑子',c:'坚果',e:'🌰',k:614,p:20.6,cb:21.9,f:53.0,fb:8.2,lv:[2,3,2,3],t:'选原味，盐焗的钠高'},
+ {n:'芝麻',a:'胡麻',c:'坚果',e:'🌰',k:559,p:19.1,cb:24.0,f:46.1,fb:14.0,lv:[3,3,3,3],t:'钙与铁都高，一勺约十克'},
+ {n:'橄榄油',a:'初榨橄榄油',c:'油脂',e:'🧴',k:899,p:0,cb:0,f:99.9,fb:0,lv:[3,3,2,3],t:'凉拌或低温用，一勺约九十千卡'},
+ {n:'酱油',a:'生抽',c:'调味',e:'🧂',k:63,p:5.6,cb:10.1,f:0.1,fb:0,lv:[2,3,2,2],t:'一勺约一克盐，先减酱油再补盐'},
+ {n:'黑咖啡',a:'美式',c:'饮品',e:'☕',k:2,p:0.1,cb:0,f:0,fb:0,lv:[3,3,2,1],t:'不加糖奶几乎零热量，孕期咖啡因每日不超两百毫克'}
 ];
 /* 修正字段 */
 FOODS.forEach(function(f){ if(f.fB!==undefined){delete f.fB;} if(!f.fb) f.fb=0; });
@@ -376,7 +441,31 @@ var DISHES = [
  {n:'燕麦牛奶',c:'早餐',e:'🥣',k:90,g:350,lv:[3,3,3,3],t:'β-葡聚糖 + 蛋白，饱腹到中午',tag:['减脂','高蛋白','快']},
  {n:'煮鸡蛋',c:'早餐',e:'🥚',k:144,g:50,lv:[3,3,3,3],t:'最便宜的优质蛋白，一天一个',tag:['高蛋白','快','省钱']},
  {n:'米饭',c:'主食',e:'🍚',k:116,g:200,lv:[3,3,2,3],t:'小碗约 150 g，减脂期半碗',tag:['省钱']},
- {n:'馒头',c:'主食',e:'🍞',k:223,g:100,lv:[3,3,2,3],t:'一个≈两小碗饭的热量',tag:['省钱','快']}
+ {n:'馒头',c:'主食',e:'🍞',k:223,g:100,lv:[3,3,2,3],t:'一个≈两小碗饭的热量',tag:['省钱','快']},
+ {n:'红烧排骨',c:'荤菜',e:'🍖',k:290,g:200,lv:[1,2,1,2],t:'糖色加油，一份近 600 kcal，配青菜解腻',tag:['想吃肉']},
+ {n:'糖醋里脊',c:'荤菜',e:'🍖',k:230,g:200,lv:[1,3,1,1],t:'先炸再裹糖醋汁，热量翻倍',tag:['想吃肉']},
+ {n:'回锅肉',c:'荤菜',e:'🥓',k:330,g:200,lv:[1,2,1,1],t:'五花肉加豆瓣酱，油盐都高',tag:['想吃辣','想吃肉']},
+ {n:'水煮鱼',c:'水产',e:'🐟',k:180,g:300,lv:[2,3,2,2],t:'鱼片本身低脂，油都在汤里，别喝汤',tag:['想吃辣','高蛋白']},
+ {n:'酸菜鱼',c:'水产',e:'🐟',k:150,g:300,lv:[2,3,2,2],t:'酸菜钠高，汤尽量不喝',tag:['想吃辣','高蛋白']},
+ {n:'清炒芦笋',c:'素菜',e:'🌾',k:55,g:200,lv:[3,3,3,3],t:'焯后快炒，叶酸留得住',tag:['清淡','快','减脂']},
+ {n:'蚝油生菜',c:'素菜',e:'🥬',k:60,g:200,lv:[3,3,2,3],t:'蚝油自带盐，生抽减半',tag:['清淡','快']},
+ {n:'蒜蓉粉丝扇贝',c:'水产',e:'🐚',k:150,g:200,lv:[2,3,2,3],t:'粉丝吸油，蒜蓉少放',tag:['高蛋白']},
+ {n:'干煸豆角',c:'素菜',e:'🌱',k:140,g:200,lv:[2,3,2,2],t:'豆角必须煸透，否则易致中毒',tag:['想吃辣']},
+ {n:'凉拌黄瓜',c:'凉菜',e:'🥒',k:45,g:150,lv:[3,3,3,3],t:'几滴香油就够，别用糖提味',tag:['清淡','快','减脂','省钱']},
+ {n:'番茄牛腩',c:'荤菜',e:'🍅',k:160,g:250,lv:[2,3,2,3],t:'炖煮撇油，番茄的维C助铁吸收',tag:['高蛋白','想吃肉']},
+ {n:'土豆炖牛肉',c:'荤菜',e:'🥔',k:150,g:300,lv:[2,3,2,3],t:'土豆当主食算，米饭要减半',tag:['高蛋白','想吃肉','省钱']},
+ {n:'香菇滑鸡',c:'荤菜',e:'🍄',k:160,g:250,lv:[3,3,2,3],t:'蒸或少油炒，鸡肉去皮更清爽',tag:['高蛋白','快']},
+ {n:'虾仁滑蛋',c:'家常菜',e:'🍤',k:150,g:200,lv:[3,3,3,3],t:'蛋白密度高，油别多放',tag:['高蛋白','快']},
+ {n:'蒸蛋羹',c:'家常菜',e:'🥚',k:80,g:200,lv:[3,3,3,3],t:'最温和的补蛋白方式，盐少一点',tag:['清淡','高蛋白','快','省钱']},
+ {n:'皮蛋瘦肉粥',c:'主食',e:'🥣',k:65,g:400,lv:[2,3,2,2],t:'钠偏高，米煮越烂升糖越快',tag:['清淡','省钱']},
+ {n:'白粥',c:'主食',e:'🥣',k:46,g:400,lv:[2,3,1,2],t:'几乎全是精制碳水，配蛋和青菜吃',tag:['清淡','省钱']},
+ {n:'手抓饼',c:'主食',e:'🥞',k:320,g:150,lv:[1,2,1,1],t:'起酥油加精制粉，一份近 500 kcal',tag:['快','省钱']},
+ {n:'酸辣粉',c:'主食',e:'🍜',k:130,g:400,lv:[2,3,2,2],t:'钠很高，汤别喝完',tag:['想吃辣','省钱']},
+ {n:'麻辣烫',c:'主食',e:'🍲',k:110,g:500,lv:[2,3,2,2],t:'多拿绿叶菜和豆制品，少拿丸滑与麻酱',tag:['想吃辣','省钱']},
+ {n:'自制汉堡',c:'主食',e:'🍔',k:250,g:200,lv:[2,3,1,1],t:'面包加肉饼加生菜，酱料减半',tag:['高蛋白','快']},
+ {n:'三明治',c:'主食',e:'🥪',k:220,g:150,lv:[3,3,2,3],t:'全麦面包夹蛋白和蔬菜，早餐很省事',tag:['高蛋白','快','省钱']},
+ {n:'水果沙拉',c:'轻食',e:'🥗',k:70,g:250,lv:[3,3,2,3],t:'别用沙拉酱，换无糖酸奶，糖少一半',tag:['清淡','减脂','快']},
+ {n:'酸奶燕麦杯',c:'早餐',e:'🥣',k:120,g:300,lv:[3,3,3,3],t:'β-葡聚糖加益生菌，五分钟搞定',tag:['高蛋白','快','减脂']}
 ];
 
 /* ============ 搭配规则（机制 + 证据等级 + 适用人群） ============ */
@@ -421,7 +510,40 @@ var PAIRS = [
  {a:'米饭',b:'汤',v:2,why:'汤泡饭咀嚼不足，血糖上升更快，胃负担也重。',ev:'C',who:['胃病','糖尿病'],sw:'饭菜单独吃，汤饭前喝'},
  {a:'香蕉',b:'柿子',v:2,why:'高单宁 + 高钾，空腹大量不宜，尤其肾功能不全者。',ev:'C',who:['肾功能不全'],sw:'选其中一种'},
  {a:'牛油果',b:'全麦面包',v:3,why:'好脂肪 + 纤维，注意总量（半个牛油果≈100 kcal）。',ev:'B',who:['减重'],sw:'半个即可'},
- {a:'鸡胸肉',b:'西兰花',v:3,why:'高蛋白 + 高纤维，健身餐标准组合。',ev:'A',who:[],sw:'无需替代'}
+ {a:'鸡胸肉',b:'西兰花',v:3,why:'高蛋白 + 高纤维，健身餐标准组合。',ev:'A',who:[],sw:'无需替代'},
+ {a:'猪肝',b:'菠菜',v:3,why:'猪肝的铁以血红素铁为主，草酸影响有限，同食还能补叶酸。',ev:'B',who:[],sw:'菠菜焯水后同炒'},
+ {a:'猪肝',b:'橙子',v:3,why:'维C 促进非血红素铁吸收，猪肝本身铁含量极高，互补成立。',ev:'A',who:[],sw:'无需替代'},
+ {a:'茶',b:'牛肉',v:2,why:'单宁与铁结合，餐后立刻喝浓茶会拉低这一餐的铁吸收。',ev:'B',who:['缺铁性贫血'],sw:'餐后一小时再喝茶'},
+ {a:'咖啡',b:'牛肉',v:2,why:'咖啡中的多酚抑制铁吸收，长期大量且餐后即饮才需在意。',ev:'B',who:['缺铁性贫血'],sw:'与正餐间隔一小时'},
+ {a:'牛奶',b:'菠菜',v:2,why:'草酸与钙结合，但一盘菜的量影响有限；菠菜焯水后更好。',ev:'B',who:['骨质疏松风险'],sw:'菠菜焯水再配奶'},
+ {a:'白酒',b:'柿子',v:2,why:'酒精刺激胃黏膜，叠上空腹与鞣酸，胃内凝块风险升高。',ev:'C',who:['胃动力差','空腹'],sw:'换苹果或香蕉'},
+ {a:'啤酒',b:'猪肝',v:1,why:'内脏嘌呤高，酒精又抑制尿酸排泄，双重叠加。',ev:'A',who:['高尿酸/痛风'],sw:'换白开水或淡茶'},
+ {a:'豆浆',b:'红糖',v:2,why:'红糖中的有机酸使豆浆蛋白凝聚，影响口感，营养损失不大。',ev:'C',who:[],sw:'改放白糖或直接不加糖'},
+ {a:'隔夜菜',b:'反复加热',v:2,why:'亚硝酸盐随存放时间上升，反复加热又损失维C，绿叶菜最好当餐吃完。',ev:'B',who:['孕妇','幼儿'],sw:'冷藏不超一天，只加热一次'},
+ {a:'咸鱼',b:'白酒',v:1,why:'高盐腌制与酒精长期叠加，对消化道与血压都不利。',ev:'B',who:['高血压','有消化道肿瘤家族史'],sw:'改新鲜鱼配淡茶'},
+ {a:'烧烤',b:'啤酒',v:2,why:'高温烤制的多环芳烃与酒精叠加，长期风险上升。',ev:'B',who:['高尿酸/痛风'],sw:'改烤蔬菜配白水'},
+ {a:'泡菜',b:'白粥',v:2,why:'高钠配精制碳水，长期不利血压，蛋白也几乎没有。',ev:'A',who:['高血压'],sw:'配水煮蛋和青菜'},
+ {a:'奶茶',b:'炸鸡',v:2,why:'高糖与高脂同餐，血糖负荷和总能量都偏高。',ev:'C',who:['减重','糖尿病'],sw:'换无糖茶配烤鸡'},
+ {a:'可乐',b:'炸鸡',v:2,why:'含糖饮料加高温油炸，一餐容易超掉半日能量。',ev:'C',who:['减重','糖尿病'],sw:'换气泡水'},
+ {a:'能量饮料',b:'白酒',v:1,why:'咖啡因掩盖酒精的抑制感，容易喝过量，心率与血压负担大。',ev:'B',who:['心律失常','高血压'],sw:'两者都别同场'},
+ {a:'柚子',b:'他汀类药物',v:1,why:'呋喃香豆素抑制 CYP3A4，血药浓度升高，肌痛风险上升。',ev:'A',who:['服他汀/部分降压药'],sw:'服药期间换苹果'},
+ {a:'牛奶',b:'四环素类抗生素',v:1,why:'钙与药物结合成难吸收的络合物，药效下降。',ev:'A',who:['正在服抗生素'],sw:'间隔两小时以上'},
+ {a:'菠菜',b:'钙片',v:2,why:'草酸与钙结合影响吸收，补钙效率下降。',ev:'B',who:['骨质疏松风险'],sw:'间隔两小时'},
+ {a:'豆制品',b:'左甲状腺素',v:2,why:'大豆异黄酮影响药物吸收，甲减用药者需错开时间。',ev:'B',who:['甲减服药'],sw:'间隔四小时'},
+ {a:'香蕉',b:'保钾利尿剂',v:1,why:'高钾食物叠加保钾药物，肾功能不全者可能血钾过高。',ev:'B',who:['肾功能不全','服保钾利尿剂'],sw:'按医嘱限量'},
+ {a:'咖啡',b:'钙',v:2,why:'大量咖啡增加尿钙排出，一天三杯以内影响有限。',ev:'C',who:['骨质疏松风险'],sw:'加奶或控制在两杯内'},
+ {a:'咸菜',b:'香蕉',v:2,why:'高钠配高钾并不抵消，钠仍会升血压；减盐才是关键。',ev:'B',who:['高血压'],sw:'咸菜减半，多吃新鲜蔬菜'},
+ {a:'醋',b:'绿叶菜',v:3,why:'酸性环境有助保存维C，凉拌时加一点醋是好事。',ev:'C',who:[],sw:'无需替代'},
+ {a:'大蒜',b:'肉类',v:3,why:'去腥提味，蒜素与蛋白无冲突，还能减少用盐。',ev:'C',who:[],sw:'无需替代'},
+ {a:'番茄',b:'鸡蛋',v:3,why:'番茄红素与优质蛋白互补，家常组合的营养逻辑成立。',ev:'A',who:[],sw:'无需替代'},
+ {a:'燕麦片',b:'酸奶',v:3,why:'β-葡聚糖加益生菌，饱腹感与肠道都受益。',ev:'B',who:[],sw:'无需替代'},
+ {a:'坚果',b:'酸奶',v:3,why:'好脂肪加蛋白，注意总量，一小把即可。',ev:'B',who:['减重'],sw:'控制在 20 g 内'},
+ {a:'红薯',b:'鸡蛋',v:3,why:'纤维加优质蛋白，早餐血糖更平稳。',ev:'B',who:[],sw:'无需替代'},
+ {a:'全麦面包',b:'鸡蛋',v:3,why:'慢消化碳水加蛋白，比白面包加果酱更稳。',ev:'A',who:[],sw:'无需替代'},
+ {a:'香蕉',b:'燕麦片',v:3,why:'钾与 β-葡聚糖，运动前后的常见组合。',ev:'A',who:[],sw:'无需替代'},
+ {a:'白粥',b:'咸鸭蛋',v:2,why:'精制碳水配高钠腌制蛋，血压与血糖都不友好。',ev:'B',who:['高血压','糖尿病'],sw:'换水煮蛋'},
+ {a:'方便面',b:'火腿肠',v:1,why:'两份高钠加工食品叠加，一餐钠可能超过全天建议量。',ev:'B',who:['高血压','肾功能不全'],sw:'加青菜和鸡蛋，调料包减半'},
+ {a:'辣条',b:'含糖饮料',v:1,why:'高盐高脂高糖三合一，能量密度极高且几乎无蛋白。',ev:'C',who:['减重','高血压'],sw:'换坚果或水果'}
 ];
 
 /* ============ 状态 ============ */
@@ -506,7 +628,7 @@ function hex2soft(h){
 /* ---------- 首页 ---------- */
 function viewHome(){
   var t=target(),k=todayKcal(),pct=Math.min(100,Math.round(k/t*100));
-  var recs=pickN(FOODS.filter(function(f){return f.lv[['fit','stu','cnd','preg'].indexOf(S.crowd)]>=2;}),3,daySeed()).map(function(f){
+  var recs=pickN(FOODS.filter(function(f){return f.lv[['fit','stu','cnd','preg'].indexOf(S.crowd)]>=2;}),3,daySeed()+homeSeed).map(function(f){
     var idx=FOODS.indexOf(f);
     return '<div class="item" onclick="openDetail('+idx+')"><div class="im">'+f.e+'</div>'+
       '<div><b>'+f.n+'</b><small>'+f.k+' kcal/100g · '+f.c+'</small></div>'+
@@ -534,7 +656,7 @@ function viewHome(){
     '<button class="btn s" style="width:100%;margin-top:10px" onclick="go(\'eat\')">按这些偏好给我建议 →</button>'+
   '</div>'+
 
-  '<div class="sec"><h3>今日推荐</h3><em>按身份与当日营养缺口</em></div>'+ recs +
+  '<div class="sec"><h3>今日推荐</h3><em style="cursor:pointer" onclick="shuffleHome()">按身份与缺口 · 换一批 ↻</em></div>'+ recs +
 
   '<div class="sec"><h3>三个入口</h3></div>'+
   '<div class="row2" style="grid-template-columns:repeat(3,1fr)">'+
@@ -544,6 +666,7 @@ function viewHome(){
   '</div>'+
   '<p class="note" style="margin-top:14px">本页热量与建议均为估算，仅供参考；不构成医疗建议。</p>';
 }
+var eatSeed=12345, homeSeed=1;
 var KWNAME={清淡:'想吃清淡','高蛋白':'高蛋白','想吃辣':'想吃辣','省钱':'省钱','快':'十分钟搞定','想吃肉':'想吃肉','减脂':'想减脂'};
 function toggleKW(k){
   var i=eatKW.indexOf(k);
@@ -716,7 +839,7 @@ function setPair(slot,name){
 /* ---------- 记一餐 ---------- */
 function openRecord(manual,dish){
   var on=(S.prefs.online&&S.api.endpoint)?'on':'off';
-  recState={photo:'',mode:manual?'off':on,cand:[],dish:(dish!==undefined?DISHES[dish]:null),portion:1};
+  recState={photo:'',mode:'off',cand:[],dish:(dish!==undefined?DISHES[dish]:null),portion:1,q:'',ck:''};
   if(dish!==undefined) recState.mode='off';
   view='record'; render(); $('app').scrollTop=0;
 }
@@ -725,8 +848,8 @@ function viewRecord(){
   var r=recState;
   var h='<div class="sec"><h3>记一餐</h3><em>先确认份量，再出数值</em></div>'+
   '<div class="seg">'+
-    '<button class="'+(r.mode==='on'?'on':'')+'" onclick="switchRec(\'on\')">🌐 联网 · 识别候选</button>'+
-    '<button class="'+(r.mode==='off'?'on':'')+'" onclick="switchRec(\'off\')">📴 离线 · 手动记</button>'+
+    '<button class="'+(r.mode==='off'?'on':'')+'" onclick="switchRec(\'off\')">✏️ 手动输入（推荐）</button>'+
+    '<button class="'+(r.mode==='on'?'on':'')+'" onclick="switchRec(\'on\')">📷 拍照（可选）</button>'+
   '</div>';
   if(r.mode==='on'){
     h+='<div class="step"><div class="no">第 1 步</div><h4>拍张照，系统给候选</h4>'+
@@ -739,28 +862,37 @@ function viewRecord(){
   } else {
     h+='<div class="step"><div class="no">第 1 步</div><h4>照片本地存档，不识别</h4>'+
       '<div class="shot" onclick="takePhoto()">'+(r.photo?'<img src="'+r.photo+'">':'📷 拍照或选图（仅存本机，用于回看）')+'</div>'+
-      '<p>当前离线模式：跳过识别，直接进入手动确认。照片不会上传。</p></div>';
+      '<p>拍照只是留个图，不打分、也不影响记录；<b>相机或相册打不开也没关系，下面直接打字记。</b>照片不会上传。</p></div>';
   }
-  h+='<div class="step hl"><div class="no">第 2 步 · 关键</div><h4>确认品类与份量（必选）</h4>'+
-    '<div class="kw">'+DISHES.slice(0,12).map(function(d,i){
-      return '<span class="'+(r.dish&&r.dish.n===d.n?'on':'')+'" onclick="pickDish('+i+')">'+d.n+'</span>';
-    }).join('')+'</div>'+
-    '<p style="margin:10px 0 2px">份量：<strong>'+(r.portion===0.5?'半份':r.portion===1?'一份':r.portion===1.5?'一份半':'两份')+
-      (r.dish?' · 约 '+Math.round(r.dish.g*r.portion)+' g':'')+'</strong></p>'+
-    '<input class="slider" type="range" min="0.5" max="2" step="0.5" value="'+r.portion+'" onchange="setPortion(this.value)">'+
-    '<div class="slabel"><span>半份</span><span>一份</span><span>一份半</span><span>两份</span></div>'+
-    '<p style="margin-top:8px">没有确认份量之前，不显示任何热量数值。</p></div>';
+  h+='<div class="step hl"><div class="no">第 2 步 · 关键</div><h4>打字输入你吃的名字（必填）</h4>'+
+    '<div class="ipt" style="margin-bottom:8px"><small>任意食物或菜式都能打，不限下面几个</small>'+
+      '<input id="recq" placeholder="如 米饭、可乐、食堂的黄焖鸡" value="'+String(r.q||'').replace(/"/g,'')+'" oninput="recSearch(this.value)" style="font-size:14px;font-weight:400"></div>'+
+    '<div id="recRes">'+recResults(r.q||'')+'</div>'+
+    (r.dish?'<div class="card" style="margin-top:8px"><div class="lb">已选 · 会按这个算</div><p style="margin:0 0 6px"><b>'+r.dish.e+' '+r.dish.n+'</b>'+
+      (r.dish.k?'<small style="color:var(--sub)"> · 约 '+r.dish.k+' kcal/100g</small>':'<small style="color:var(--sub)"> · 未收录热量</small>')+'</p>'+
+      (r.dish.k?
+        '<p style="margin:6px 0 2px">份量：<strong>'+(r.portion===0.5?'半份':r.portion===1?'一份':r.portion===1.5?'一份半':'两份')+
+        ' · 约 '+Math.round(r.dish.g*r.portion)+' g</strong></p>'+
+        '<input class="slider" type="range" min="0.5" max="2" step="0.5" value="'+r.portion+'" onchange="setPortion(this.value)">'+
+        '<div class="slabel"><span>半份</span><span>一份</span><span>一份半</span><span>两份</span></div>'
+        :'<div class="ipt" style="margin-top:8px"><small>这一份大约多少千卡（可留空，留空记「未计热量」）</small>'+
+          '<input type="number" inputmode="numeric" placeholder="例如 350" value="'+String(r.ck||'').replace(/"/g,'')+'" onchange="setCK(this.value)" style="font-size:14px;font-weight:400"></div>')+
+      '</div>':'')+
+    '<p style="margin-top:8px">确认份量（或热量）之前，不显示任何数值。</p></div>';
   if(r.dish){
-    var kcal=Math.round(r.dish.k*r.dish.g*r.portion/100);
+    var hasK=!!r.dish.k;
+    var kcal=hasK?Math.round(r.dish.k*r.dish.g*r.portion/100):(parseFloat(r.ck)||0);
     h+='<div class="step"><div class="no">第 3 步</div><h4>结果 · 可存入今日记录</h4>'+
-      '<div class="resnum"><b>'+kcal+'</b><small>kcal · '+r.dish.n+'</small></div>'+
-      '<div class="macro"><div><b>'+Math.round(r.dish.k*r.dish.g*r.portion/100*0.18)+' g</b><small>约蛋白</small></div>'+
-      '<div><b>'+Math.round(r.dish.g*r.portion)+' g</b><small>重量</small></div>'+
-      '<div><b>'+(r.dish.lv[crowdIdx()]===3?'推荐':r.dish.lv[crowdIdx()]===2?'适量':'忌口')+'</b><small>你的身份</small></div></div>'+
-      '<p>数值来自本地热量库按份量折算，与是否联网无关。</p>'+
+      (kcal?'<div class="resnum"><b>'+Math.round(kcal)+'</b><small>kcal · '+r.dish.n+'</small></div>'
+           :'<div class="resnum"><b>—</b><small>未计热量 · '+r.dish.n+'</small></div>')+
+      '<div class="macro">'+
+        (hasK?'<div><b>'+Math.round(r.dish.k*r.dish.g*r.portion/100*0.18)+' g</b><small>约蛋白</small></div>'+
+              '<div><b>'+Math.round(r.dish.g*r.portion)+' g</b><small>重量</small></div>':'')+
+        '<div><b>'+(r.dish.lv[crowdIdx()]===3?'推荐':r.dish.lv[crowdIdx()]===2?'适量':'忌口')+'</b><small>你的身份</small></div></div>'+
+      '<p>'+(hasK?'数值来自本地热量库按份量折算，与是否联网无关。':'这个名字库里没有，热量按你填的算；不填就先记为「未计热量」，不会替你编一个数。')+'</p>'+
       '<button class="btn p" style="width:100%;margin-top:10px" onclick="saveLog()">存入今日记录</button></div>';
   } else {
-    h+='<div class="step"><div class="no">第 3 步</div><h4>还没选品类</h4><p>先在上面选一个菜式，系统才会按份量给出热量。</p></div>';
+    h+='<div class="step"><div class="no">第 3 步</div><h4>还没选品类</h4><p>先在上面的输入框里打字，点一下匹配到的条目；库里没有就点「自己记一条」。</p></div>';
   }
   h+='<p class="note">热量为估算值，仅供参考，不作为营养处方。</p>';
   return h;
@@ -770,15 +902,17 @@ function switchRec(m){
   recState.mode=m; render();
 }
 function takePhoto(){
-  var inp=document.createElement('input');
-  inp.type='file'; inp.accept='image/*';
-  inp.onchange=function(){
-    var f=inp.files&&inp.files[0]; if(!f) return;
-    var rd=new FileReader();
-    rd.onload=function(){ recState.photo=rd.result; if(recState.mode==='on') recognize(rd.result); else render(); };
-    rd.readAsDataURL(f);
-  };
-  inp.click();
+  try{
+    var inp=document.createElement('input');
+    inp.type='file'; inp.accept='image/*';
+    inp.onchange=function(){
+      var f=inp.files&&inp.files[0]; if(!f) return;
+      var rd=new FileReader();
+      rd.onload=function(){ recState.photo=rd.result; if(recState.mode==='on') recognize(rd.result); else render(); };
+      rd.readAsDataURL(f);
+    };
+    inp.click();
+  }catch(e){ toast('这台设备打不开相机/相册，直接打字记吧'); }
 }
 function recognize(dataUrl){
   if(!(S.prefs.online&&S.api.endpoint)){ recState.cand=[]; render(); toast('未配置识别服务，请手动选择'); return; }
@@ -790,13 +924,39 @@ function recognize(dataUrl){
       .catch(function(){ recState.cand=[]; render(); toast('识别失败，已切回手动确认'); });
   }catch(e){ recState.cand=[]; render(); toast('识别不可用，已切回手动确认'); }
 }
-function pickDish(i){ recState.dish=DISHES[i]; render(); }
+function pickDish(i){ recState.dish=DISHES[i]; recState.ck=''; render(); }
+function pickFood(i){ var f=FOODS[i]; recState.dish={n:f.n,e:f.e,k:f.k,g:100,lv:f.lv}; recState.portion=1; recState.ck=''; render(); }
+function addCustom(name){ name=(name||'').trim(); if(!name) return; recState.dish={n:name,e:'🍽',k:null,g:null,lv:[2,2,2,2],custom:true}; recState.ck=''; render(); }
+function setCK(v){ recState.ck=(v===undefined||v===null)?'':String(v); render(); }
+function recSearch(v){ recState.q=v; var box=document.getElementById('recRes'); if(box) box.innerHTML=recResults(v); }
+function recResults(q){
+  q=(q||'').trim();
+  if(!q){
+    return '<p class="note" style="margin:4px 0">不输入也能用：下面是常吃的，点一下即可。</p><div class="kw">'+
+      DISHES.slice(0,8).map(function(d,i){ return '<span onclick="pickDish('+i+')">'+d.e+' '+d.n+'</span>'; }).join('')+'</div>';
+  }
+  var ds=DISHES.map(function(d,i){return{d:d,i:i}}).filter(function(o){return o.d.n.indexOf(q)>=0;}).slice(0,6);
+  var fs=FOODS.map(function(f,i){return{f:f,i:i}}).filter(function(o){return o.f.n.indexOf(q)>=0||o.f.a.indexOf(q)>=0;}).slice(0,6);
+  var h='';
+  if(ds.length) h+='<div class="sec" style="margin:6px 0 2px"><h3 style="font-size:12px">菜式</h3></div><div class="kw">'+
+    ds.map(function(o){return '<span onclick="pickDish('+o.i+')">'+o.d.e+' '+o.d.n+'</span>';}).join('')+'</div>';
+  if(fs.length) h+='<div class="sec" style="margin:8px 0 2px"><h3 style="font-size:12px">食材 · 按 100 g 计</h3></div><div class="kw">'+
+    fs.map(function(o){return '<span onclick="pickFood('+o.i+')">'+o.f.e+' '+o.f.n+'</span>';}).join('')+'</div>';
+  if(!ds.length&&!fs.length){
+    var clean=q.split("'").join('').split('"').join('');
+    h+='<p class="note" style="margin:6px 0">库里没有「'+clean+'」，热量没法自己算。</p>'+
+      '<div class="kw"><span onclick="addCustom(\''+clean+'\')">＋ 按「'+clean+'」记一条</span></div>';
+  }
+  return h;
+}
 function setPortion(v){ recState.portion=parseFloat(v); render(); }
 function saveLog(){
   var d=recState.dish; if(!d) return;
-  S.log.push({n:d.n,k:Math.round(d.k*d.g*recState.portion/100),g:Math.round(d.g*recState.portion),d:todayKey(),
-    t:new Date().toTimeString().slice(0,5),photo:recState.photo?1:0});
-  save(); toast('已存入今日记录'); go('home');
+  var hasK=!!d.k;
+  var k=hasK?Math.round(d.k*d.g*recState.portion/100):(parseFloat(recState.ck)||0);
+  S.log.push({n:d.n,k:k,g:hasK?Math.round(d.g*recState.portion):null,d:todayKey(),
+    t:new Date().toTimeString().slice(0,5),photo:recState.photo?1:0,custom:hasK?0:1});
+  save(); toast(k?'已存入今日记录':'已记录 · 未计热量'); go('home');
 }
 
 /* ---------- 我的 ---------- */
@@ -846,7 +1006,7 @@ function viewMe(){
 
   '<div class="card"><div class="lb">记忆记录 · 共 '+S.log.length+' 条</div>'+
     (S.log.length?'<ul class="hist">'+S.log.slice(-5).reverse().map(function(x){
-      return '<li><span>'+x.n+' '+x.g+'g</span><em>'+x.k+' kcal · '+x.d+' '+x.t+'</em></li>';
+      return '<li><span>'+x.n+(x.g?' '+x.g+'g':'')+'</span><em>'+(x.k?x.k+' kcal':'未计热量')+' · '+x.d+' '+x.t+'</em></li>';
     }).join('')+'</ul>':'<p class="note" style="margin:0">还没有记录。去首页记第一餐吧。</p>')+
     (S.log.length?'<button class="btn ghost" onclick="clearLog()">清空记录</button>':'')+'</div>'+
 
@@ -884,7 +1044,7 @@ function viewEat(){
     if(!sel.length) return true;
     return sel.every(function(k){ return d.tag.indexOf(k)>=0; })||sel.some(function(k){ return d.tag.indexOf(k)>=0; });
   });
-  var pick=pool.slice(0,3);
+  var pick=pickN(pool,3,eatSeed);
   var stores=S.stores.filter(function(s){
     var t=s.tag||[];
     return !sel.length || t.some(function(k){ return sel.indexOf(k)>=0; });
@@ -914,12 +1074,14 @@ function viewEat(){
         ' · '+(s.tag&&s.tag.length?s.tag.map(function(t){return KWNAME[t]||t}).join(' / '):'未设标签')+'</small></div></div>';
     }).join('');
   }
-  h+='<button class="btn s" style="width:100%;margin-top:10px" onclick="render()">换一批</button>'+
+  h+='<button class="btn s" style="width:100%;margin-top:10px" onclick="shuffleEat()">换一批 · 从 '+pool.length+' 道里重新轮换</button>'+
   '<p class="note" style="margin-top:12px">推荐为偏好匹配结果，店铺信息由你自己添加，不构成消费建议。</p>';
   return h;
 }
 
 /* ---------- 浮窗 ---------- */
+function shuffleEat(){ eatSeed=(eatSeed*7919+13)%99991+1; render(); }
+function shuffleHome(){ homeSeed=(homeSeed*7919+13)%99991+1; render(); }
 function toggleQuick(){ $('quick').classList.toggle('show'); }
 
 /* 初始化 */
